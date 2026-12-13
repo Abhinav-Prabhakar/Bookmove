@@ -27,7 +27,7 @@ WHAT TO TRY
 
 THE DOCUMENTS IN THIS FOLDER
   · README-Private-Demo.txt — this file: how to run and what to try.
-  · README-GitHub.md — the public project README, included for reference.
+  · README.md — the public project README, included for reference.
   · Siles-Press-Proposal.md — the submission proposal for Siles Press.
 
 This build contains licensed text and figures. It is for private review and is
