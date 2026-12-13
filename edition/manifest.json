@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "id": "silman-reassess-4e",
+  "title": "How to Reassess Your Chess",
+  "subtitle": "Chess Mastery Through Chess Imbalances",
+  "author": "Jeremy Silman",
+  "edition": "Fourth Edition",
+  "publisher": "Siles Press",
+  "year": 2010,
+  "kind": "edition",
+  "default": true,
+  "file": "pack.json",
+  "stats": {
+    "chapters": 9,
+    "diagrams": 485,
+    "liveDiagrams": 485,
+    "words": 179617,
+    "pages": 648
+  }
+}
